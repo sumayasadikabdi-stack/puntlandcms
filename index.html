@@ -1,0 +1,360 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Puntland Police | Criminal Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<input type="checkbox" id="menu-toggle" hidden>
+<input type="checkbox" id="theme-toggle" hidden>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo">
+            <div class="logo-icon">🛡️</div>
+            <div>
+                <h2>PUNTLAND</h2>
+                <span>POLICE DEPARTMENT</span>
+            </div>
+        </div>
+
+        <div class="nav-label">MAIN MENU</div>
+
+        <nav>
+            <a href="#" class="nav-link active">
+                <span>▦</span> Dashboard
+            </a>
+            <a href="#" class="nav-link">
+                <span>👤</span> Criminal Records
+            </a>
+            <a href="#" class="nav-link">
+                <span>📁</span> Criminal Cases
+            </a>
+            <a href="#" class="nav-link">
+                <span>👮</span> Police Officers
+            </a>
+            <a href="#" class="nav-link">
+                <span>📍</span> Police Stations
+            </a>
+            <a href="#" class="nav-link">
+                <span>📊</span> Reports
+            </a>
+        </nav>
+
+        <div class="nav-label settings-label">SYSTEM</div>
+
+        <nav>
+            <a href="#" class="nav-link">
+                <span>⚙</span> Settings
+            </a>
+            <a href="#" class="nav-link">
+                <span>❓</span> Help & Support
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="admin-avatar">AD</div>
+            <div>
+                <strong>System Admin</strong>
+                <small>Administrator</small>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Header -->
+        <header class="topbar">
+
+            <div class="header-left">
+                <label for="menu-toggle" class="hamburger">
+                    ☰
+                </label>
+
+                <div>
+                    <h3>Dashboard</h3>
+                    <p>Puntland Police Management System</p>
+                </div>
+            </div>
+
+            <div class="header-right">
+
+                <label for="theme-toggle" class="theme-button">
+                    <span class="light-icon">☀️</span>
+                    <span class="dark-icon">🌙</span>
+                    <span>Theme</span>
+                </label>
+
+                <div class="notification">🔔</div>
+
+                <div class="profile">
+                    <div class="admin-avatar">AD</div>
+                    <div class="profile-info">
+                        <strong>Admin User</strong>
+                        <small>Super Admin</small>
+                    </div>
+                </div>
+
+            </div>
+        </header>
+
+        <!-- Page Body -->
+        <section class="content">
+
+            <div class="welcome">
+                <div>
+                    <h1>Welcome Back, Administrator 👋</h1>
+                    <p>Here's what's happening in your police department today.</p>
+                </div>
+                <div class="date-box">
+                    <span>📅</span>
+                    15 December 2026
+                </div>
+            </div>
+
+            <!-- Statistics -->
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Total Criminal Records</span>
+                        <div class="stat-icon blue">👤</div>
+                    </div>
+                    <h2>1,248</h2>
+                    <p class="stat-note">Registered records</p>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Active Cases</span>
+                        <div class="stat-icon orange">📂</div>
+                    </div>
+                    <h2>186</h2>
+                    <p class="stat-note">Currently under review</p>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Closed Cases</span>
+                        <div class="stat-icon green">✓</div>
+                    </div>
+                    <h2>842</h2>
+                    <p class="stat-note">Cases marked closed</p>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Police Officers</span>
+                        <div class="stat-icon purple">👮</div>
+                    </div>
+                    <h2>324</h2>
+                    <p class="stat-note">Registered officers</p>
+                </div>
+
+            </div>
+
+            <!-- Quick Actions -->
+            <div class="section-heading">
+                <div>
+                    <h2>Quick Actions</h2>
+                    <p>Common administrative tasks</p>
+                </div>
+            </div>
+
+            <div class="actions-grid">
+                <a href="#" class="action-card">
+                    <span class="action-icon blue">＋</span>
+                    <div>
+                        <strong>Register Criminal</strong>
+                        <small>Create a new record</small>
+                    </div>
+                </a>
+
+                <a href="#" class="action-card">
+                    <span class="action-icon orange">📁</span>
+                    <div>
+                        <strong>New Case</strong>
+                        <small>Register a new case</small>
+                    </div>
+                </a>
+
+                <a href="#" class="action-card">
+                    <span class="action-icon green">📊</span>
+                    <div>
+                        <strong>Generate Report</strong>
+                        <small>View department reports</small>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Recent Criminal Records -->
+            <div class="section-heading records-heading">
+                <div>
+                    <h2>Recent Criminal Records</h2>
+                    <p>Overview of recently registered records</p>
+                </div>
+                <a href="#" class="view-all">View All →</a>
+            </div>
+
+            <div class="table-container">
+                <div class="table-toolbar">
+                    <h3>Criminal Records</h3>
+                    <div class="search-box">
+                        <span>⌕</span>
+                        <input type="search" placeholder="Search records...">
+                    </div>
+                </div>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>RECORD ID</th>
+                            <th>NAME</th>
+                            <th>CASE TYPE</th>
+                            <th>LOCATION</th>
+                            <th>DATE</th>
+                            <th>STATUS</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>#PCR-001</td>
+                            <td>
+                                <div class="person">
+                                    <div class="person-avatar">AM</div>
+                                    <strong>Ahmed Mohamed</strong>
+                                </div>
+                            </td>
+                            <td>Theft</td>
+                            <td>Garowe</td>
+                            <td>12 Dec 2026</td>
+                            <td><span class="status pending">Pending</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>#PCR-002</td>
+                            <td>
+                                <div class="person">
+                                    <div class="person-avatar">AS</div>
+                                    <strong>Abdi Said</strong>
+                                </div>
+                            </td>
+                            <td>Fraud</td>
+                            <td>Bosaso</td>
+                            <td>10 Dec 2026</td>
+                            <td><span class="status active">Under Review</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>#PCR-003</td>
+                            <td>
+                                <div class="person">
+                                    <div class="person-avatar">OH</div>
+                                    <strong>Omar Hassan</strong>
+                                </div>
+                            </td>
+                            <td>Assault</td>
+                            <td>Galkayo</td>
+                            <td>08 Dec 2026</td>
+                            <td><span class="status closed">Closed</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>#PCR-004</td>
+                            <td>
+                                <div class="person">
+                                    <div class="person-avatar">MH</div>
+                                    <strong>Mohamed Hassan</strong>
+                                </div>
+                            </td>
+                            <td>Other</td>
+                            <td>Qardho</td>
+                            <td>06 Dec 2026</td>
+                            <td><span class="status pending">Pending</span></td>
+                        </tr>
+
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Recent Activity -->
+            <div class="bottom-grid">
+
+                <div class="panel">
+                    <h2>Recent Activities</h2>
+                    <p class="panel-subtitle">Latest system activities</p>
+
+                    <div class="activity">
+                        <div class="activity-icon blue">＋</div>
+                        <div>
+                            <strong>New record registered</strong>
+                            <p>A new sample record was created.</p>
+                            <small>Today · 09:30 AM</small>
+                        </div>
+                    </div>
+
+                    <div class="activity">
+                        <div class="activity-icon green">✓</div>
+                        <div>
+                            <strong>Case status updated</strong>
+                            <p>A sample case was marked closed.</p>
+                            <small>Yesterday · 02:15 PM</small>
+                        </div>
+                    </div>
+
+                    <div class="activity">
+                        <div class="activity-icon orange">📄</div>
+                        <div>
+                            <strong>Report generated</strong>
+                            <p>Monthly report was generated.</p>
+                            <small>Yesterday · 11:00 AM</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="panel department-panel">
+                    <h2>Department Overview</h2>
+                    <p class="panel-subtitle">Administrative summary</p>
+
+                    <div class="department-row">
+                        <span>Police Stations</span>
+                        <strong>18</strong>
+                    </div>
+
+                    <div class="department-row">
+                        <span>Registered Officers</span>
+                        <strong>324</strong>
+                    </div>
+
+                    <div class="department-row">
+                        <span>Active Cases</span>
+                        <strong>186</strong>
+                    </div>
+
+                    <div class="department-row">
+                        <span>System Status</span>
+                        <span class="status active">Online</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <footer>
+                <p>© 2026 Puntland Police Department. All Rights Reserved.</p>
+                <p>Criminal Management System | Version 1.0</p>
+            </footer>
+
+        </section>
+    </main>
+</div>
+
+</body>
+</html>
